@@ -17,3 +17,11 @@ body
     left: 0;
     outline: none;
 }
+
+canvas.webgl {
+    touch-action: none;
+}
+
+.lil-gui {
+    display: none !important;
+}
